@@ -12,7 +12,7 @@ export const site = {
   },
   // Header nav. Point these at /pricing etc. once those routes exist.
   nav: [
-    { label: "Features", href: "/#features" },
+    { label: "Features", href: "/features" },
     { label: "Pricing", href: "/#pricing" },
     { label: "FAQ", href: "/#faq" },
   ],

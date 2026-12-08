@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { DownloadButtons } from "@/components/DownloadButtons";
 import { site } from "@/content/site";
 import canvas from "../../public/screenshots/canvas.png";
@@ -108,6 +109,9 @@ export default function Home() {
             </li>
           ))}
         </ul>
+        <Link href="/features" className="mt-6 inline-block font-medium text-accent hover:underline">
+          See all features <span aria-hidden="true">→</span>
+        </Link>
         <Image
           src={workspaces}
           sizes={shotSizes}
