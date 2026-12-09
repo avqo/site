@@ -6,10 +6,6 @@ export const site = {
   url: "https://endearing-paprenjak-a9fbae.netlify.app",
   description:
     "A Mac app where every workspace is a git worktree with its own coding-agent chat. Run Claude Code and Codex in parallel, with your own login.",
-  links: {
-    releases: "https://github.com/avqo/Releases/releases",
-    reportProblem: "https://github.com/avqo/Releases/issues/new/choose",
-  },
   // Header nav. Point these at /pricing etc. once those routes exist.
   nav: [
     { label: "Features", href: "/features" },

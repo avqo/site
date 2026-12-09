@@ -39,16 +39,7 @@ const faq: [string, React.ReactNode][] = [
   ],
   ["Do I need Linear?", "No. Skip Linear and just open a workspace."],
   ["How do updates work?", "The app updates itself."],
-  [
-    "Found a bug?",
-    <>
-      Use Help › Report a problem in the app, or{" "}
-      <a href={site.links.reportProblem} className="underline underline-offset-4 hover:text-fg">
-        open an issue on GitHub
-      </a>
-      .
-    </>,
-  ],
+  ["Found a bug?", "Use Help › Report a problem in the app."],
 ];
 
 export default function Home() {
