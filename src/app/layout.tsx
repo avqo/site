@@ -45,7 +45,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               ))}
               <li>
                 <Link href="/#download" className="rounded-md bg-fg px-3 py-1.5 font-medium text-bg">
-                  Download
+                  Coming soon
                 </Link>
               </li>
             </ul>
@@ -57,14 +57,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <p>
               © {new Date().getFullYear()} {site.name}
             </p>
-            <ul className="flex gap-6">
-              <li>
-                <a href={site.links.releases} className="hover:text-fg">Releases</a>
-              </li>
-              <li>
-                <a href={site.links.reportProblem} className="hover:text-fg">Report a problem</a>
-              </li>
-            </ul>
           </div>
         </footer>
       </body>
